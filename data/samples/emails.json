@@ -1,0 +1,44 @@
+[
+  {
+    "id": "m01", "thread_id": "t01", "sender": "updates@social.example",
+    "subject": "Mai đã thích bài viết của bạn",
+    "body": "Xem các hoạt động gần đây.",
+    "received_at": "2026-12-18T08:00:00+07:00", "label": "Spam"
+  },
+  {
+    "id": "m02", "thread_id": "t02", "sender": "updates@social.example",
+    "subject": "MỜI PHỎNG VẤN Python Intern",
+    "body": "Bạn có thể xác nhận lịch vào thứ Hai không?",
+    "received_at": "2026-12-18T08:15:00+07:00", "label": "Important"
+  },
+  {
+    "id": "m03", "thread_id": "t03", "sender": "orders@shop.example",
+    "subject": "Đơn hàng đã được giao",
+    "body": "Đơn hàng 123 đã đến nơi.",
+    "received_at": "2026-12-18T09:00:00+07:00", "label": "Normal"
+  },
+  {
+    "id": "m04", "thread_id": "t04", "sender": "partner@studio.example",
+    "subject": "Kế hoạch bàn giao",
+    "body": "Bạn xem giúp mình bản cập nhật nhé.",
+    "received_at": "2026-12-18T10:00:00+07:00", "label": "Important"
+  },
+  {
+    "id": "m05", "thread_id": "t05", "sender": "offers@shop.example",
+    "subject": "Flash sale cuối tuần",
+    "body": "Giảm giá 50%. Unsubscribe.",
+    "received_at": "2026-12-18T11:00:00+07:00", "label": "Spam"
+  },
+  {
+    "id": "m06", "thread_id": "t06", "sender": "billing@music.example",
+    "subject": "Thông báo về gói Premium",
+    "body": "Ngày mai chúng tôi sẽ thu phí tháng tiếp theo.",
+    "received_at": "2026-12-18T12:00:00+07:00", "label": "Important"
+  },
+  {
+    "id": "m07", "thread_id": "t06", "sender": "momotalent@gmail.com",
+    "subject": "INVATION TO COGNITIVE TEST",
+    "body": "We would like to invite you participating our test",
+    "received_at": "2026-12-18T13:00:00+07:00", "label":"Important"
+  }
+]
